@@ -1,0 +1,4 @@
+mcp>=2.3
+yowasp-yosys
+openai
+pytest

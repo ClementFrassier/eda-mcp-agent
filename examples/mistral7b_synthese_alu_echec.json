@@ -1,0 +1,6 @@
+{
+  "question": "Quels designs sont disponibles ? Synthétise alu.v et donne le nombre total de cellules.",
+  "model": "mistral:7b",
+  "steps": [],
+  "answer": " Commence par list_designs pour voir les fichiers disponibles :\n```\n[{\"name\":\"list_designs\", \"arguments\":{}}]\n```\nPour synthétiser le design alu.v, utilise synthesize_design :\n```\n[{\"name\":\"synthesize_design\", \"arguments\":{\"filename\": \"alu.v\"}}]\n```\nCela devrait renvoyer le nombre total de cellules logiques."
+}
